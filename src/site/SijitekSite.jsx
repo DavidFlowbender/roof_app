@@ -224,7 +224,7 @@ function ArchitecturalRoofPlate() {
           <span className="sjk-sheet-cell-val">Construction Tech</span>
         </div>
         <div className="sjk-sheet-cell">
-          <span className="sjk-sheet-cell-lbl">Flagship Tool</span>
+          <span className="sjk-sheet-cell-lbl">Software</span>
           <span className="sjk-sheet-cell-val">RoofCalc Pro</span>
         </div>
       </div>
